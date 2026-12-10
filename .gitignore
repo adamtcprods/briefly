@@ -1,0 +1,15 @@
+node_modules
+.next
+.env
+.env.local
+.venv
+__pycache__
+.pytest_cache
+*.pyc
+models
+llama.cpp/
+/public/pdfjs/
+
+.runtime/
+supabase/.temp/
+*.tsbuildinfo
